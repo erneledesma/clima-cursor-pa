@@ -11,7 +11,7 @@ npm install
 ### Paso 2: Configurar Variables de Entorno
 El archivo `.env.local` ya está creado con tu API key. Si necesitas modificarlo, el formato es:
 ```
-VITE_API_KEY=438bb6e763a1efc0d729770ca5186754
+VITE_API_KEY=''
 VITE_API_URL=http://api.agromonitoring.com/agro/1.0/weather
 ```
 
